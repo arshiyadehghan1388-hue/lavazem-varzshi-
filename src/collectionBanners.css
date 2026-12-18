@@ -1,0 +1,23 @@
+.collection-banners{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(170px,16vw,250px);gap:12px;margin:20px 0 34px}
+.collection-banners>a{position:relative;display:flex;align-items:flex-start;grid-column:span 2;overflow:hidden;isolation:isolate;border-radius:12px;padding:clamp(12px,1.5vw,25px);background:#eee9df;color:#1c3028}
+.collection-banners>a:first-child{grid-row:span 2}.collection-banners>a:nth-child(4){grid-column:span 3}.collection-banners>a:last-child{grid-column:span 1}
+.collection-banners>a:nth-child(2){background:#e8eff7}.collection-banners>a:nth-child(3){background:#f5e1d9}.collection-banners>a:nth-child(4){background:#e4eeea}.collection-banners>a:nth-child(5){background:#e9e9f2}
+.collection-copy{display:grid;gap:6px;max-width:72%}.collection-copy strong{font-size:clamp(16px,1.65vw,28px);line-height:1.45}.collection-copy span{font-size:clamp(11px,1vw,15px)}.collection-copy b{justify-self:start;margin-top:3px;padding:4px 11px;background:#22493b;color:white;border-radius:18px;font-size:12px}
+.collection-banners .product-studio,.collection-banners img.sports-photo{position:absolute;inset:auto auto 0 0;width:58%;height:72%;z-index:-1;background:none;transition:transform .35s}.collection-banners .studio-floor,.collection-banners .product-studio:before{display:none}.collection-banners .studio-subject img{-webkit-box-reflect:none}
+.collection-banners>a:first-child .product-studio{width:100%;height:70%}.collection-banners .collection-scene img.sports-photo{inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.collection-banners .collection-scene{color:white;background:#14303a}.collection-scene:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,transparent,#102324de)}.collection-banners a:hover .product-studio,.collection-banners a:hover img.sports-photo{transform:scale(1.04)}
+@media(max-width:850px){.collection-banners{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:175px}.collection-banners>a,.collection-banners>a:nth-child(n){grid-column:span 1;grid-row:auto}.collection-banners>a:first-child{grid-column:span 2}.collection-banners>a:first-child .product-studio{width:58%;height:100%}}
+@media(prefers-reduced-motion:reduce){.collection-banners img,.collection-banners .product-studio{transition:none!important}}
+.boot-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.boot-links button[aria-pressed=true]{background:#234c3d;color:white}
+.boot-details{font-size:12px;color:#0b674b;margin-block:8px 0}.boot-details:hover{text-decoration:underline}
+.equipment-card button.boot-details{align-self:flex-start;border:0;background:transparent;padding:3px 0}
+.boot-preview{width:min(92vw,480px);max-height:88vh;overflow:auto;border:1px solid #ccd8d0;border-radius:16px;background:#f4f8f5;color:#172620;padding:18px}
+.boot-preview::backdrop{background:#0b2117a6}.boot-preview form{display:flex;justify-content:flex-end}.boot-preview .product-studio{max-height:300px}
+.collection-banners.team-banners{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(250px,28vw,440px)}
+.collection-banners.team-banners>a:nth-child(n){grid-column:auto;grid-row:auto}
+.collection-banners.team-banners .collection-copy{max-width:85%}
+.collection-banners.team-banners .collection-product .product-studio{width:72%;height:78%}
+@media(max-width:720px){
+ .collection-banners.team-banners{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(180px,45vw,265px)}
+ .collection-banners.team-banners>a:first-child{grid-column:1/-1}
+ .collection-banners.team-banners .collection-product .product-studio{width:84%;height:68%}
+}

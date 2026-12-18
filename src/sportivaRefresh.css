@@ -1,0 +1,32 @@
+:root{--sport-ink:#102523;--sport-green:#087052;--sport-lime:#d8f863}
+.market{background:#f4f6f1}
+.market-cover{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:12px;width:min(94%,1500px);margin:18px auto 0}
+.cover-main,.cover-side>a{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:#142b29;color:#fff}
+.cover-main{min-height:clamp(360px,39vw,580px);display:flex;flex-direction:column;justify-content:end;padding:clamp(20px,4vw,60px)}
+.cover-main img,.cover-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cover-main img{object-position:center 42%;animation:cover-in .42s ease-out}
+.cover-main:after,.cover-side>a:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,#0b201ef5 2%,#102722b7 44%,#0d241825 85%),linear-gradient(0deg,#0b201ed0,transparent 55%)}
+.cover-copy{max-width:570px;animation:arrive .4s ease-out}
+.cover-copy h1{font-size:clamp(42px,5.8vw,95px);line-height:1.15;letter-spacing:-.05em;margin:0;color:white;text-wrap:balance}
+.cover-copy p{color:#eef5e9;font-size:clamp(14px,1.3vw,20px);max-width:36ch;line-height:1.9;margin:15px 0 23px}
+.cover-action{display:inline-flex;align-items:center;gap:14px;background:var(--sport-lime);color:#182a1c;padding:10px 20px;border-radius:30px;font-weight:800;min-height:44px}
+.cover-action:hover{background:#efffc0;color:#182a1c}.cover-action span{font-size:20px}
+.cover-switch{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.cover-switch button{min-height:44px;color:white;border:1px solid #ffffff85;background:#102822a6;border-radius:22px;padding:5px 14px}.cover-switch button[aria-pressed=true]{color:#102822;background:#fff;border-color:#fff}
+.cover-side{display:grid;grid-template-rows:1fr 1fr;gap:12px}
+.cover-side>a{display:flex;align-items:end;justify-content:space-between;gap:8px;padding:clamp(14px,2vw,28px)}
+.cover-side>a:after{background:linear-gradient(0deg,#0c2118ec,transparent 80%)}
+.cover-side strong{color:white;font-size:clamp(17px,2vw,33px);letter-spacing:-.035em}.cover-side span{border:1px solid #fff9;border-radius:50%;width:36px;height:36px;flex:none;display:grid;place-items:center}
+.cover-side img{transition:transform .35s ease}.cover-side a:hover img{transform:scale(1.055)}
+.market .benefits{width:min(94%,1500px);margin:12px auto 0;border:1px solid #dce5dc;border-radius:13px;background:#fff}.market .benefits svg{color:#166749}
+.market .circles header,.market .merch-row header{padding:27px 0 12px}.market .circles header h2{padding:0;text-align:start}.market .circles h2,.market .merch-row h2{font-size:clamp(22px,2.65vw,44px);color:var(--sport-ink);letter-spacing:-.045em}
+.market .merch-row header>a,.market .circles header>a{display:inline-flex;align-items:center;padding:6px 12px;min-height:42px;border-radius:25px;border:1px solid #cbd9ce;background:white;white-space:nowrap}
+.market .merch .equipment-card,.discovery .grid .equipment-card{border-radius:16px;background:#fff;border-color:#dbe5dc!important}
+.market .merch .equipment-card{width:calc((100% - 40px)/5)}.apparel-frame .product-studio{background:#e8eeea}
+.market .merch .equipment-card h3{margin-block:5px 10px}.market .collection-banners{padding:0;margin-block:22px 10px}.market .collection-banners>a,.market .sport-features a{border-radius:16px}.market .travel-banner{border-radius:18px}
+.discovery .facets{border-radius:16px;background:#e8eee8}.discovery .sport-photo-heading{border-radius:18px}.kit-hero{border-radius:0 0 24px 24px}
+@keyframes cover-in{from{opacity:.57}to{opacity:1}}
+@media(max-width:900px){.market .merch .equipment-card{width:calc((100% - 30px)/4)}}
+@media(max-width:650px){.market-cover{display:block;margin-top:9px}.cover-main{min-height:390px;padding:18px;border-radius:15px}.cover-main:after{background:linear-gradient(0deg,#0b201e 3%,#112521bd 46%,#0c231530 95%)}.cover-side{margin-top:8px;grid-template-columns:1fr 1fr;grid-template-rows:124px;gap:8px}.cover-side>a{border-radius:12px;padding:11px}.cover-side strong{font-size:15px}.cover-side span{width:25px;height:25px}.cover-switch{margin-top:18px}.market .merch .equipment-card{width:calc((100% - 14px)/2.12)}.market .merch-row header>a,.market .circles header>a{font-size:11px;padding-inline:8px}.market .circles header,.market .merch-row header{gap:7px}.market .benefits a{min-height:44px;align-content:center}}
+@media(prefers-reduced-motion:reduce){.cover-main img,.cover-copy{animation:none}.cover-side img{transition:none}}
+.auto-pan-rail .rail-track{scroll-snap-type:none;scroll-behavior:auto}
+.auto-pan-rail .rail-motion{display:block;margin:4px 0 0 auto;min-height:44px;background:white;color:#214d3d;border:1px solid #cbd9ce;border-radius:22px;padding:4px 14px;font-size:12px}

@@ -1,0 +1,70 @@
+const words={
+ 'martial arts':'ورزش‌های رزمی', 'home gym':'باشگاه خانگی',
+ 'wrist wrap':'بند مچ', 'weight lifting':'وزنه‌برداری', 'water bottle':'قمقمه',
+ for:'برای', and:'و', with:'با', sports:'ورزشی', adjustable:'قابل تنظیم',
+ boxing:'بوکس', karate:'کاراته', fitness:'بدنسازی', water:'آب', exercise:'تمرین',
+ yoga:'یوگا', gym:'باشگاه', table:'میز', home:'خانگی', grip:'دستگیره',
+ workout:'تمرین', badminton:'بدمینتون', ski:'اسکی', rope:'طناب', equipment:'تجهیزات',
+ running:'دویدن', net:'تور', portable:'قابل حمل', the:'', hiking:'پیاده‌روی', camping:'کمپینگ',
+ gear:'لوازم', strap:'بند', mat:'زیرانداز', weight:'وزنه', gymnastics:'ژیمناستیک',
+ inch:'اینچ', bike:'دوچرخه', pilates:'پیلاتس', wrestling:'کشتی', air:'هوا',
+ wrist:'مچ', belt:'کمربند', hand:'دست', bottle:'بطری', pads:'پد', waterproof:'ضدآب',
+ hockey:'هاکی', holder:'نگهدارنده', roller:'غلتک', adults:'بزرگسالان',
+ board:'تخته', speed:'سرعت', heavy:'سنگین',
+
+ 'crown awards':'کراون اواردز', 'ram rugby':'رم راگبی', 'sky bounce':'اسکای بانس',
+ 'sure-grip':'شور گریپ', 'cap barbell':'کپ باربل', 'franklin sports':'فرانکلین اسپورتس',
+ 'amazon basics':'آمازون بیسیکس', 'arena gifts':'آرنا گیفتس', 'cliff keen':'کلیف کین',
+ 'deagle mma':'دیگل', 'python racquetball':'پایتون راکت‌بال', 'pine tree':'پاین تری',
+ 'alps mountaineering':'آلپس مانتینیرینگ', 'off white':'آف وایت', 'red black':'قرمز و مشکی',
+ 'light blue':'آبی روشن', 'dark blue':'آبی تیره', 'royal blue':'آبی کاربنی',
+ 'charcoal grey':'خاکستری زغالی', 'olive green':'سبز زیتونی',
+ hayabusa:'هایابوسا', garmin:'گارمین', venum:'ونوم', select:'سلکت', salomon:'سالومون',
+ skechers:'اسکچرز', everlast:'اورلست', petzl:'پتزل', spalding:'اسپالدینگ',
+ butterfly:'باترفلای', tecnifibre:'تکنی‌فایبر', rdx:'آر دی ایکس', rawlings:'رالینگز',
+ joola:'یولا', rubbers:'رویه‌های لاستیکی', sportybella:'اسپورتی‌بلا', dunlop:'دانلوپ',
+ shimano:'شیمانو', quechua:'کچوا', burton:'برتون', gejoy:'جی‌جوی', cressi:'کرسی',
+ seac:'سیاک', vgeby:'وی‌جی‌بی', baden:'بادن', ringside:'رینگ‌ساید', besportble:'بس‌پورتبل',
+ yes4all:'یس فور آل', reusch:'رویش', titleist:'تایتلیست', callaway:'کالاوی',
+ gilbert:'گیلبرت', sokito:'سوکیتو', menabo:'منابو', liverpool:'لیورپول',
+ barcelona:'بارسلونا', madrid:'مادرید', united:'یونایتد', arsenal:'آرسنال', chelsea:'چلسی',
+ predator:'پرداتور', mercurial:'مرکوریال', tiempo:'تمپو', phantom:'فانتوم',
+ streetgato:'استریت‌گاتو', morelia:'مورلیا', hyperfast:'هایپرفست', menor:'منور',
+ performance:'عملکردی', classic:'کلاسیک', pro:'حرفه‌ای', elite:'الیت', premium:'پریمیوم',
+ junior:'نوجوانان', adult:'بزرگسال', unisex:'زنانه و مردانه',
+ backpack:'کوله‌پشتی', wristband:'مچ‌بند', racket:'راکت', racquet:'راکت', paddle:'راکت',
+ plastic:'پلاستیک', aluminum:'آلومینیوم', graphite:'گرافیت',
+ steel:'فولاد', wood:'چوب', mesh:'توری', pu:'پلی‌یورتان', abs:'پلاستیک ای‌بی‌اس',
+ recreation:'تفریحی', match:'مسابقه', pack:'بسته', pair:'جفت', set:'مجموعه',
+ lightweight:'سبک', indoor:'سالنی', outdoor:'فضای باز', replacement:'یدکی',
+
+ 'new balance':'نیوبالانس', 'liverpool fc':'لیورپول', 'pre game':'پیش از مسابقه',
+ 'red pepper':'قرمز فلفلی', 'one size':'تک‌سایز', 'extra large':'خیلی بزرگ', 'x-large':'خیلی بزرگ',
+ 'under armour':'آندر آرمور', 'the north face':'نورث فیس', 'table tennis':'تنیس روی میز',
+ 'size 5':'سایز ۵', 'n/a':'نامشخص', 'indoor court':'سالن',
+ sportiva:'اسپرتیوا', nike:'نایکی', adidas:'آدیداس', puma:'پوما', joma:'جوما',
+ mizuno:'میزونو', asics:'اسیکس', wilson:'ویلسون', head:'هد', speedo:'اسپیدو',
+ arena:'آرنا', yonex:'یونکس', babolat:'بابولات', reebok:'ریباک', molten:'مولتن', mikasa:'میکاسا',
+ mens:'مردانه', womens:'زنانه', men:'مردانه', women:'زنانه', kids:'کودکان', youth:'نوجوانان',
+ jersey:'پیراهن', jerseys:'پیراهن', soccer:'فوتبال', english:'انگلیس', football:'فوتبال',
+ futsal:'فوتسال', basketball:'بسکتبال', volleyball:'والیبال', tennis:'تنیس', squash:'اسکواش',
+ ball:'توپ', balls:'توپ', shoes:'کفش', gloves:'دستکش', shorts:'شلوارک', bag:'کیف',
+ training:'تمرینی', official:'رسمی', size:'سایز', fan:'هواداری', player:'بازیکن',
+ black:'مشکی', white:'سفید', red:'قرمز', blue:'آبی', green:'سبز', yellow:'زرد',
+ grey:'خاکستری', gray:'خاکستری', orange:'نارنجی', pink:'صورتی', purple:'بنفش',
+ navy:'سرمه‌ای', gold:'طلایی', silver:'نقره‌ای', brown:'قهوه‌ای', beige:'بژ',
+ rubber:'لاستیک', leather:'چرم', cotton:'پنبه', nylon:'نایلون', polyester:'پلی‌استر',
+ synthetic:'مصنوعی', foam:'فوم', large:'بزرگ', medium:'متوسط', small:'کوچک',
+ xs:'خیلی کوچک', s:'کوچک', m:'متوسط', l:'بزرگ', xl:'خیلی بزرگ', xxl:'دو ایکس‌لارج',
+ fg:'چمن طبیعی', ag:'چمن مصنوعی بلند', tf:'چمن مصنوعی کوتاه', sg:'زمین نرم', ic:'سالن',
+ cm:'سانتی‌متر', mm:'میلی‌متر', kg:'کیلوگرم', lbs:'پوند', mma:'رزمی ترکیبی',
+};
+const letters='ا ب سی دی ای اف جی اچ آی جِی کا ال ام ان اُ پی کیو آر اس تی یو وی دبلیو ایکس وای زد'.split(' ');
+const terms=Object.keys(words).sort((a,b)=>b.length-a.length);
+const english=new RegExp('(?<![A-Za-z])(?:'+terms.join('|')+')(?![A-Za-z])|[A-Za-z]+','gi');
+
+export function displayPersian(value){
+ if(typeof value!=='string')return value;
+ return value.replace(english,token=>words[token.toLowerCase()]??[...token.toLowerCase()].map(letter=>letters[letter.charCodeAt(0)-97]).join('‌'))
+  .replace(/[0-9]/g,digit=>'۰۱۲۳۴۵۶۷۸۹'[digit]);
+}
