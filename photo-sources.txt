@@ -1,0 +1,20 @@
+/images/photo-3.webp https://sportmall.ir/storage/photos/332/محصولات/دمبل-ایروبیک-4-کیلوگرم.webp
+/images/photo-6.webp https://sportmall.ir/storage/photos/332/محصولات/mat-alex-مت-یوگا-الکس-کد-HA01_003.webp
+/images/photo-8.webp https://sportmall.ir/storage/photos/332/آیکون دسته بندی/15a3f93b-7df5-4a89-9950-ed7e51e8d75a.png
+/images/photo-10.webp https://sportmall.ir/storage/photos/shares/shops/830/products/z6XaqAs6k5GqloWbAZ5anMr8c9eTAa7kPBHwiuPd.webp
+/images/photo-13.webp https://sportmall.ir/storage/photos/332/محصولات/مینی-لوپ-قرمز.webp
+/images/photo-14.webp https://sportmall.ir/storage/photos/332/محصولات/طناب-ورزشی-برنا-کد-BA_003.webp
+/images/photo-15.webp https://sportmall.ir/storage/photos/332/دستکش-بدنسازي-مردانه-گوريلا.webp
+/images/photo-18.webp https://sportmall.ir/storage/photos/332/محصولات/HC_001.webp
+/images/photo-20.webp https://sportmall.ir/storage/photos/332/محصولات/قمقمه-شفاف-در-پیچی-کد--BA11_006.webp
+/images/photo-1.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/13212.jpg
+/images/photo-2.jpg https://raw.githubusercontent.com/e93fem/fashion-product-images-small/master/images/18003.jpg
+/images/photo-4.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/17931.jpg
+/images/photo-5.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/10783.jpg
+/images/photo-7.jpg https://raw.githubusercontent.com/e93fem/fashion-product-images-small/master/images/13089.jpg
+/images/photo-9.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/10533.jpg
+/images/photo-11.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/31447.jpg
+/images/photo-12.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/19494.jpg
+/images/photo-16.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/36075.jpg
+/images/photo-17.jpg https://raw.githubusercontent.com/e93fem/fashion-product-images-small/master/images/11258.jpg
+/images/photo-19.jpg https://raw.githubusercontent.com/youngyanglu/fashion-product-images-small/master/images/clothing/17531.jpg

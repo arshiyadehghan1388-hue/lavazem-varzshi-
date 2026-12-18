@@ -1,0 +1,192 @@
+[
+  {
+    "id": 11001,
+    "name": "استوک نایک مرکوریال ویپر ۱۷ الیت FG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "FG",
+    "referencePrice": 260,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/007d54db-bd1c-41c1-84aa-79994b54af82/VAPOR+17+ELITE+FG.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "FG · چمن طبیعی سفت",
+    "description": "کفش فوتبال با زیرهٔ FG برای چمن طبیعی سفت. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11002,
+    "name": "استوک نایک مرکوریال سوپرفلای ۱۱ الیت FG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "FG",
+    "referencePrice": 295,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/80e400bc-f455-4325-a3f5-36ee4258e3fd/ZM+SUPERFLY+11+ELITE+FG.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "FG · چمن طبیعی سفت",
+    "description": "کفش فوتبال با زیرهٔ FG برای چمن طبیعی سفت. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11003,
+    "name": "استوک نایک فانتوم ۶ الیت ساق کوتاه FG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "FG",
+    "referencePrice": 260,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b253c634-7d65-42cc-85f1-a803c48f18f1/PHANTOM+6+LOW+ELITE+FG.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "FG · چمن طبیعی سفت",
+    "description": "کفش فوتبال با زیرهٔ FG برای چمن طبیعی سفت. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11004,
+    "name": "استوک نایک تمپو مائسترو الیت FG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "FG",
+    "referencePrice": 250,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/c9113529-6aa5-494a-a267-6ea8469fc939/TIEMPO+MAESTRO+ELITE+FG.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "FG · چمن طبیعی سفت",
+    "description": "کفش فوتبال با زیرهٔ FG برای چمن طبیعی سفت. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11005,
+    "name": "استوک نایک فانتوم ۶ پرو ساق کوتاه AG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "AG",
+    "referencePrice": 160,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/1ab15d94-386f-4a43-a3ea-4f4d2719e755/PHANTOM+6+LOW+PRO+AG-PRO.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "AG · چمن مصنوعی نسل جدید",
+    "description": "کفش فوتبال با زیرهٔ AG برای چمن مصنوعی نسل جدید. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11006,
+    "name": "استوک نایک تمپو مائسترو الیت AG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "AG",
+    "referencePrice": 250,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/978b138e-b6b3-4bd7-9e83-fd89d6554e35/TIEMPO+MAESTRO+ELITE+AGPRO+LV8.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "AG · چمن مصنوعی نسل جدید",
+    "description": "کفش فوتبال با زیرهٔ AG برای چمن مصنوعی نسل جدید. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11007,
+    "name": "استوک نایک مرکوریال ویپر ۱۷ آکادمی وینیسیوس TF",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "TF",
+    "referencePrice": 100,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/76d966a3-7a41-4a30-96ab-405a5f8a4f1f/VAPOR+17+ACADEMY+TF+VJR.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "TF · چمن مصنوعی کوتاه",
+    "description": "کفش فوتبال با زیرهٔ TF برای چمن مصنوعی کوتاه. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11008,
+    "name": "استوک نایک تمپو لیگرا پرو TF",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "TF",
+    "referencePrice": 150,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b79d5d0e-0cbb-480a-a02f-098f132d2ddd/TIEMPO+LIGERA+PRO+TF.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "TF · چمن مصنوعی کوتاه",
+    "description": "کفش فوتبال با زیرهٔ TF برای چمن مصنوعی کوتاه. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11009,
+    "name": "استوک نایک تمپو مائسترو الیت SG",
+    "sport": 1,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "SG",
+    "referencePrice": 250,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/046a0ceb-0bd1-4e72-be10-83fda19c15f0/TIEMPO+MAESTRO+ELT+SG-PRO+LV8P.png"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "SG · چمن طبیعی نرم و خیس",
+    "description": "کفش فوتبال با زیرهٔ SG برای چمن طبیعی نرم و خیس. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  },
+  {
+    "id": 11010,
+    "name": "استوک نایک تمپو ری‌اکت گاتو IC",
+    "sport": 2,
+    "brand": "Nike",
+    "category": "کفش",
+    "collection": "football-boots",
+    "kind": "کفش فوتبال",
+    "surface": "IC",
+    "referencePrice": null,
+    "price": 0,
+    "reference": true,
+    "images": [
+      "/catalog/futsal/11010-0.webp"
+    ],
+    "source": "https://www.nike.com/w/soccer-cleats-1gdj0z7nkdmz8hciaz96cn6",
+    "spec": "IC · فوتسال و سالن",
+    "description": "کفش فوتسال با زیرهٔ IC برای فوتسال و سالن. سایز و رنگ قابل سفارش پس از بررسی موجودی تأیید می‌شوند."
+  }
+]

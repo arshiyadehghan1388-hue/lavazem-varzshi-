@@ -1,0 +1,10 @@
+.market .circles img.sports-photo{object-fit:cover;padding:0;border:2px solid #253747;background:#14202b}
+.market-hero:has(.sports-photo),.promo-grid a:has(.sports-photo),.travel-banner:has(.sports-photo),.discovery h1.sport-photo-heading{background:#101a24!important;isolation:isolate;position:relative;overflow:hidden;color:#fff}
+.market .market-hero img.sports-photo,.market .promo-grid img.sports-photo,.market .travel-banner img.sports-photo,.sport-photo-heading img.sports-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;mix-blend-mode:normal;z-index:-2}
+.market-hero:has(.sports-photo):after,.promo-grid a:has(.sports-photo):after,.travel-banner:has(.sports-photo):after,.sport-photo-heading:after{content:'';position:absolute;inset:0;background:linear-gradient(270deg,#091724ee,rgba(8,28,47,.64) 34%,rgba(9,24,40,.08) 80%);pointer-events:none;z-index:-1}
+.market-hero:has(.sports-photo) p,.travel-banner:has(.sports-photo) p{color:#f3f8ff}.market-hero:has(.sports-photo) .hero-message a,.promo-grid a:has(.sports-photo) small{background:#f4f9ff;color:#122433}
+.market-hero:has(.sports-photo) .hero-dots button[aria-current=true]:before{background:#fff}
+.discovery h1.sport-photo-heading{display:flex;align-items:end;min-height:clamp(170px,24vw,365px);padding:4%;border-radius:12px}
+.photo-credits article{display:flex;align-items:center;gap:18px;border-bottom:1px solid #ced8e0;padding:16px 0;overflow-wrap:anywhere}
+.photo-credits article img{width:24%;border-radius:6px}.photo-credits h2{margin:0;font-size:18px}.photo-credits a{color:#075e48;text-decoration:underline}
+@media(max-width:650px){.market-hero:has(.sports-photo) .hero-message{width:63%}.market-hero:has(.sports-photo):after,.promo-grid a:has(.sports-photo):after{background:linear-gradient(270deg,#081a2ce6,#08192b30)}}
